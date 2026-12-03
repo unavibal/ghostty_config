@@ -1,7 +1,7 @@
 # -----------------------------------------------------------
 # Default prog
 # -----------------------------------------------------------
-command = /opt/homebrew/bin/fish
+command = /bin/zsh
 env = XDG_CONFIG_HOME=/Users/diego/.config
 
 # -----------------------------------------------------------
@@ -42,3 +42,11 @@ keybind = cmd+shift+k=toggle_command_palette
 # Bell: no sound (Ghostty default is already no-audio)
 # -----------------------------------------------------------
 bell-features = no-system,no-audio,attention,title,no-border
+
+# -----------------------------------------------------------
+# SSH: always send TERM=xterm-256color to remote hosts, like WezTerm.
+# xterm-ghostty is unknown on most servers (breaks grey
+# zsh-autosuggestions) and many bash setups (e.g. Debian/Ubuntu
+# .bashrc) only enable colors for *-256color.
+# -----------------------------------------------------------
+shell-integration-features = ssh-env
